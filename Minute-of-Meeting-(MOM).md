@@ -25,8 +25,7 @@ backlogs
 backlogs
 --------
 
-Android:
-~~~~~~~
+### Android
 
 * B1: reference to source code: https://github.com/philipplackner/CameraXGuide/blob/taking-photos/app/src/main/java/com/plcoding/cameraxguide/MainActivity.kt
 * B2: assign image to global variable
@@ -36,8 +35,7 @@ Android:
 * SAVE java url to config.yaml, read it
 * Unittest all the functions
 
-Java
-~~~~
+### Java
 
 * receive image from android app
 * save file into system 
