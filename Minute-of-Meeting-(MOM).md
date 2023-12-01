@@ -15,3 +15,28 @@ backlogs
 8. Study about **Docker** and **Docker compose**
 9. Study about **Microservice**
 10. Github Action --> **CI/CD**
+
+
+
+2023-Dec-02
+===========
+
+----------
+backlogs
+----------
+
+Android:
+  B1: reference to source code: https://github.com/philipplackner/CameraXGuide/blob/taking-photos/app/src/main/java/com/plcoding/cameraxguide/MainActivity.kt
+  B2: assign image to global variable
+  B3: create unit test to check if global variable is image
+       bitmap is a matrix, has value from 0 -255
+
+  B3: pass global variable to upload file function 
+
+  SAVE java url to config.yaml, read it
+
+Java 
+ receive image from android app
+ save file into system 
+ save file'path into db
+ create Unit Test to check all above function
