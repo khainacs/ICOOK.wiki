@@ -41,3 +41,17 @@ backlogs
 * save file into system 
 * save file'path into db
 * create Unit Test to check all above function
+
+2023-Dec-11
+===========
+
+* Capture image &  send to Java Web server (Done)
+* Save images into server files, then save the file path to database (Done)
+
+--------
+backlogs
+--------
+
+* check whether the Java server sends the saved file path to the Python Fast API.
+* Fast API send a random string to Java Web server --> Java sends to Android
+
